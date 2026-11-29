@@ -97,7 +97,8 @@
         "en": "@copylee/dsh-academic"
       },
       "description": {
-        "en": "DeepSeek Harness 学术插件：连接本机或在线的 Zotero 文库；多源论文检索（arXiv、OpenAlex、Crossref、PubMed、知网、Google Scholar 等）、阅读开放获取全文、获取引文、核验参考文献；内置文献综述、论文精读、写作润色、模拟审稿等学术技能。"
+        "en": "DeepSeek Harness 学术插件：连接本机或在线的 Zotero 文库；多源论文检索（arXiv、OpenAlex、Crossref、PubMed、知网、Google Scholar 等）、阅读开放获取全文、获取引文、核验参考文献；内置文献综述、论文精读、写作润色、模拟审稿等学术技能。",
+        "zh": "学术写作助手插件：连接你的 Zotero 文献库，多源检索文献（arXiv、OpenAlex、Crossref、PubMed 等），阅读并提取全文要点、生成引用，直接在 DSH 里完成文献调研与学术写作全流程。"
       }
     },
     {
@@ -612,7 +613,8 @@
         "en": "@linxin666/dsh-client-ui-skill-explorer"
       },
       "description": {
-        "en": "DSH skill center: browse loaded skills by source (bundled / project / user / custom / runtime), enable or disable, create and delete, in a web GUI panel."
+        "en": "DSH skill center: browse loaded skills by source (bundled / project / user / custom / runtime), enable or disable, create and delete, in a web GUI panel.",
+        "zh": "DSH 技能中心面板：在网页 GUI 里按来源（内置/项目/用户/自定义/运行时）浏览已加载技能，支持启用、禁用、新建和删除，技能管理一目了然。"
       }
     },
     {
@@ -1163,7 +1165,8 @@
         "en": "@liustack/modlens"
       },
       "description": {
-        "en": "Plug-in vision for text-only LLMs, powered by the free Antigravity CLI"
+        "en": "Plug-in vision for text-only LLMs, powered by the free Antigravity CLI",
+        "zh": "为纯文本 LLM 提供视觉能力的插件视觉桥：读取本地图片或网页截图，返回布局、文字转录与要点摘要，让不会看图的模型也能理解图片内容。基于免费的 Antigravity CLI，无需额外 API Key。"
       }
     },
     {
@@ -2215,7 +2218,8 @@
         "en": "@michengai/dsh-archive-manager"
       },
       "description": {
-        "en": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs."
+        "en": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs.",
+        "zh": "会话归档管理器：归档、恢复、收藏和彻底删除会话，并可诊断损坏的会话日志，帮你的会话列表保持整洁。"
       }
     },
     {
@@ -3465,7 +3469,8 @@
         "en": "@michengai/dsh-skills-manager"
       },
       "description": {
-        "en": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH"
+        "en": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
+        "zh": "DSH 技能管理器：在 DeepSeek Harness 中统一、安全地加载和管理本地 Agent Skills，避免手动改配置文件。"
       }
     },
     {
@@ -3512,7 +3517,8 @@
         "en": "@tt-a1i/archify-dsh"
       },
       "description": {
-        "en": "Opt-in DeepSeek Harness Skill-only bundle for the Archify architecture-diagram skill."
+        "en": "Opt-in DeepSeek Harness Skill-only bundle for the Archify architecture-diagram skill.",
+        "zh": "Archify 架构图技能的可选 DSH skill-only bundle（选择性安装）：把 Archify 的架构图绘制技能随包带入 DSH，供需要画系统架构图的用户按需启用。"
       }
     },
     {
@@ -3991,7 +3997,8 @@
         "en": "@twinsearth/ai-prison-dsh-plugin"
       },
       "description": {
-        "en": "AI Prison for DSH: ten governance tools wrapping the aiprison CLI (levels, status, watchdog status, demo, drill, inspect, verify, repair-tail, watchdog bridge, version visibility) plus a panel for the L0–L5 matrix, the audit-chain state and what each rele"
+        "en": "AI Prison for DSH: ten governance tools wrapping the aiprison CLI (levels, status, watchdog status, demo, drill, inspect, verify, repair-tail, watchdog bridge, version visibility) plus a panel for the L0–L5 matrix, the audit-chain state and what each rele",
+        "zh": "AI Prison 治理插件：10 个治理工具封装 aiprison CLI（等级、状态、看门狗、演练、审计链校验、修复等），附带 L0-L5 惩戒矩阵面板与审计链状态展示，为 AI agent 提供模拟惩戒与恢复治理。"
       }
     },
     {
@@ -4716,7 +4723,8 @@
         "en": "@v587d/capital-generation"
       },
       "description": {
-        "en": "Capital Generation：面向中国散户的 AI 投资助手插件"
+        "en": "Capital Generation：面向中国散户的 AI 投资助手插件",
+        "zh": "面向中国散户的 A股/港股/美股 AI 投研插件：安装后新会话多出「自动模式/行情专家/资讯专员」三种模式，用自然语言查行情、财务、公告与新闻，自动完成取数、数据质检、资料检索与图表，给出带来源的研究结论；含 CapGen 投研自动化。不代交易、不保证数据准确，建议独立 profile 运行。"
       }
     },
     {
@@ -4943,7 +4951,8 @@
         "en": "@vectorize-io/hindsight-coding-agents"
       },
       "description": {
-        "en": "Reflect-only Hindsight long-term memory for coding agents (harness-pluggable: opencode, …), with automatic background ingestion (no setup CLI)."
+        "en": "Reflect-only Hindsight long-term memory for coding agents (harness-pluggable: opencode, …), with automatic background ingestion (no setup CLI).",
+        "zh": "Hindsight 长期记忆插件（仅反思模式）：为 coding agent 提供跨会话的长期记忆，后台自动摄取会话历史，无需额外配置，支持 opencode 等多种 harness 接入。"
       }
     },
     {
@@ -6133,7 +6142,8 @@
         "en": "@xmanrui/dsh-im"
       },
       "description": {
-        "en": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, and QQ to DSH."
+        "en": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, and QQ to DSH.",
+        "zh": "多平台即时通讯接入插件：把 Telegram、WhatsApp、Slack、Discord、Matrix、微信、飞书、企业微信、钉钉、QQ 等 10 个平台桥接到 DSH，在聊天软件里直接和你的 agent 对话。"
       }
     },
     {
@@ -6252,7 +6262,8 @@
         "en": "@zilliz/memsearch-dsh"
       },
       "description": {
-        "en": "MemSearch plugin for DeepSeek Harness: shared markdown memory across agents, with capture, on-demand recall, memory-recall skill, and a skill-candidate review panel."
+        "en": "MemSearch plugin for DeepSeek Harness: shared markdown memory across agents, with capture, on-demand recall, memory-recall skill, and a skill-candidate review panel.",
+        "zh": "MemSearch 记忆插件：跨 agent 共享的 markdown 记忆库，支持自动捕获、按需召回、memory-recall 技能和技能候选审核面板，让多个 agent 共享同一份项目记忆。"
       }
     },
     {
@@ -98432,7 +98443,8 @@
         "en": "billion-context"
       },
       "description": {
-        "en": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all"
+        "en": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all",
+        "zh": "上下文压缩插件：让 100K 小窗口也能跑超长任务——token 节省约 5 倍，单会话可持续数月（数十亿 token），并提供压缩质量对账；适用于所有 agent（pi、OpenCode、Codex、Claude Code 等）。"
       }
     },
     {
@@ -98461,7 +98473,8 @@
         "en": "dsh-aris"
       },
       "description": {
-        "en": "ARIS research-workflow skills as a DeepSeek Harness bundle: 82 skills plus cross-model adversarial review through Codex."
+        "en": "ARIS research-workflow skills as a DeepSeek Harness bundle: 82 skills plus cross-model adversarial review through Codex.",
+        "zh": "ARIS 科研工作流技能包（bundle 形态）：把 82 个科研技能带入 DSH，覆盖文献综述、idea 生成、实验、写作与投稿，并支持通过 Codex 做跨模型对抗式审稿。"
       }
     },
     {
@@ -98880,7 +98893,8 @@
         "en": "dsh-better-sidebar"
       },
       "description": {
-        "en": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers"
+        "en": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers",
+        "zh": "侧边栏增强插件：把文件树、编辑器、变更列表、任务和侧聊整合进一列侧边栏，且每个会话独立一套；在 设置→Side card 配置，并向其他插件开放侧边栏标签页与文件查看器注册服务。"
       }
     },
     {
@@ -99635,7 +99649,8 @@
         "en": "dsh-chat-link-actions"
       },
       "description": {
-        "en": "Right-click any attachment or path in the DSH transcript and hand it to your own action: send it to a WeChat contact, open it in Chrome, or whatever you configure. One right-click, any entry point; menus are drawn in the app's own style, never the system "
+        "en": "Right-click any attachment or path in the DSH transcript and hand it to your own action: send it to a WeChat contact, open it in Chrome, or whatever you configure. One right-click, any entry point; menus are drawn in the app's own style, never the system ",
+        "zh": "聊天右键动作插件：在会话记录里右键任意附件或文件路径，按你自己的配置处理——发给微信联系人、用 Chrome 打开等；菜单跟随应用风格，一次右键接通任意入口。"
       }
     },
     {
@@ -101287,7 +101302,8 @@
         "en": "dsh-context"
       },
       "description": {
-        "en": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves."
+        "en": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
+        "zh": "上下文洞察与管理插件：提供上下文仪表盘和 context 命令，直观查看当前上下文的构成与演变，帮助理解和优化 token 用量。"
       }
     },
     {
@@ -102819,7 +102835,8 @@
         "en": "dsh-free-search"
       },
       "description": {
-        "en": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
+        "en": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/",
+        "zh": "DSH 免费网页搜索插件：聚合 42 个搜索引擎（Bing、DuckDuckGo、SearXNG、Exa、Tavily、Brave、百度、知乎、秘塔等，多数免 Key），支持搜索与网页抓取，无需 API Key 即可用。"
       }
     },
     {
@@ -103781,7 +103798,8 @@
         "en": "dsh-mnemon"
       },
       "description": {
-        "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box."
+        "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
+        "zh": "可组合的视图式上下文插件：可插拔的记忆来源与策略，开箱即用提供分层记忆与自进化技能，把散落的上下文组织成可检索的视图。"
       }
     },
     {
@@ -105928,7 +105946,8 @@
         "en": "dsh-mobile-plugin"
       },
       "description": {
-        "en": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)"
+        "en": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)",
+        "zh": "DSH 移动端配套插件：提供手机 App 使用的 /api/mobile/v1 移动 API 与中继客户端（desktop profile 构建，dsh 0.2.x），让你在手机上远程访问桌面端的 DSH。"
       }
     },
     {
@@ -105957,7 +105976,8 @@
         "en": "dsh-our-free-model"
       },
       "description": {
-        "en": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 CodeArts、CodeBuddy、WorkBuddy、LobsterAI、Qoder、TRAE、Cline、Loomy、Raccoon、MiniMax、ZCode、Gemini 十三个账号渠道（原有匿名免费通道保留）（登录、账号池、积分领取、本地 OpenAI 网关与局域"
+        "en": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 CodeArts、CodeBuddy、WorkBuddy、LobsterAI、Qoder、TRAE、Cline、Loomy、Raccoon、MiniMax、ZCode、Gemini 十三个账号渠道（原有匿名免费通道保留）（登录、账号池、积分领取、本地 OpenAI 网关与局域",
+        "zh": "Our Free Model —— DSH 装完即用的免费模型聚合：无需注册 API Key，直接使用 DeepSeek V4.1 Flash、Kimi K3 等当前热门模型；底层对接 EAC 协议池（2.0 版），汇入 CodeArts、CodeBuddy、LobsterAI、Qoder、TRAE、Cline、MiniMax 等十余种工具账号池，原生 OpenAI 兼容接口。"
       }
     },
     {
@@ -106844,7 +106864,8 @@
         "en": "dsh-ppt"
       },
       "description": {
-        "en": "DeepSeek Harness 大师级演示文稿引擎与 16:9 胶片灯箱工作台：支持 1:1 套用公司固定模板（保留 PowerPoint 母版视图可编辑原生 slideMaster + 自动安全区与深浅对比度适配）、41 种双端原生可编辑图谱、三模权威深研与 SLOP-01..15 自修、企业品牌宪章锁、24 主题 / 20 范本、整卡联动动效与逆向 Office/QA/双语包导出，一键交付离线 HTML + PPTX。"
+        "en": "DeepSeek Harness 大师级演示文稿引擎与 16:9 胶片灯箱工作台：支持 1:1 套用公司固定模板（保留 PowerPoint 母版视图可编辑原生 slideMaster + 自动安全区与深浅对比度适配）、41 种双端原生可编辑图谱、三模权威深研与 SLOP-01..15 自修、企业品牌宪章锁、24 主题 / 20 范本、整卡联动动效与逆向 Office/QA/双语包导出，一键交付离线 HTML + PPTX。",
+        "zh": "DSH 演示文稿大师（PPT 四合一）：生成 16:9 幻灯片与工作台，支持套用真实 PowerPoint 母版（原生可编辑 slideMaster）、自动补全与无障碍对比度净化、41 种双原生可编辑图套件与专业模板，内置 SLOP 合规审查，输出 HTML + PPTX 双格式。"
       }
     },
     {
@@ -108061,7 +108082,8 @@
         "en": "dsh-remote"
       },
       "description": {
-        "en": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout."
+        "en": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.",
+        "zh": "SSH 远程工作区插件：跨主机并行管理多个项目，支持远程文件浏览与编辑、递归搜索、终端、Git diff，以及绑定工作区的 Agent 工具（远程改代码、构建、跑测试），可选 IDE 布局。"
       }
     },
     {
@@ -108987,7 +109009,8 @@
         "en": "dsh-rewind-plugin"
       },
       "description": {
-        "en": "In-window conversation rewind with workspace file restore"
+        "en": "In-window conversation rewind with workspace file restore",
+        "zh": "会话内回退插件：把对话回退到之前任意一步，并同步恢复工作区文件到当时状态，方便放心试错、随时撤销 AI 的改动。"
       }
     },
     {
@@ -110159,7 +110182,8 @@
         "en": "dsh-roost"
       },
       "description": {
-        "en": "把 QQ 开放平台的官方机器人接进 DeepSeek Harness：首次接入向导自动装好 Roost 内核并完成一键直连，每个会话独立持久上下文，三层记忆（事实/日记/图谱），情绪影响主动搭话，按说话人分档收放本地工具，扩展以 MCP server 形式装载。"
+        "en": "把 QQ 开放平台的官方机器人接进 DeepSeek Harness：首次接入向导自动装好 Roost 内核并完成一键直连，每个会话独立持久上下文，三层记忆（事实/日记/图谱），情绪影响主动搭话，按说话人分档收放本地工具，扩展以 MCP server 形式装载。",
+        "zh": "基于 QQ 官方机器人平台私嫁的 DSH 桥接插件：首次接入自动安装 Roost 内核组件，支持每个会话独立的模式切换（真实/角色/图谱）、多模态消息、群管理等扩展能力。"
       }
     },
     {
@@ -110269,7 +110293,8 @@
         "en": "dsh-tools"
       },
       "description": {
-        "en": "DSH web plugin: personal toolbox with per-feature toggles, task-done corner notification, and one-click dsh web restart."
+        "en": "DSH web plugin: personal toolbox with per-feature toggles, task-done corner notification, and one-click dsh web restart.",
+        "zh": "DSH 网页端个人工具箱：每个功能独立开关，任务完成角落通知，一键重启 dsh web。"
       }
     },
     {
@@ -110292,7 +110317,8 @@
         "en": "dsh-travel-planner"
       },
       "description": {
-        "en": "旅行规划师：DeepSeek Harness (DSH) 的旅行规划 agent——实时查高铁/机票/酒店与真实路线，交付单文件 HTML 路书"
+        "en": "旅行规划师：DeepSeek Harness (DSH) 的旅行规划 agent——实时查高铁/机票/酒店与真实路线，交付单文件 HTML 路书",
+        "zh": "旅行规划师 agent preset：一句话需求即可实时查询高铁/机票/酒店与真实路线，最终交付一份可离线打开的单文件 HTML 旅行路书，含逐日行程与实用信息。"
       }
     },
     {
@@ -110600,7 +110626,8 @@
         "en": "dsh-univer-office"
       },
       "description": {
-        "en": "DSH × Univer integration with a bundled collaboration Gateway and Viewer: inline previews, live floating Worktree windows, and session-end review actions in DeepSeek Harness."
+        "en": "DSH × Univer integration with a bundled collaboration Gateway and Viewer: inline previews, live floating Worktree windows, and session-end review actions in DeepSeek Harness.",
+        "zh": "DSH 的 Univer 办公集成：内置协作 Gateway 与 Viewer，支持表格/文档/幻灯片的内联预览、实时浮窗 Worktree 窗口，以及会话结束时的审阅动作。"
       }
     },
     {
@@ -110746,7 +110773,8 @@
         "en": "dsh-web-mobile"
       },
       "description": {
-        "en": "尽可能的使dsh适配竖屏等移动端设备"
+        "en": "尽可能的使dsh适配竖屏等移动端设备",
+        "zh": "DSH Web UI 移动端适配插件：让 DSH 在手机竖屏下也好用——弹窗改底部浮层、适配刘海屏安全区与深浅主题、输入区窄屏不重叠，长会话大 JSON 自动压缩提速；平板限宽居中，桌面端完全不干预。"
       }
     },
     {
@@ -111303,7 +111331,8 @@
         "en": "dsh-wechat"
       },
       "description": {
-        "en": "Bridge WeChat (iLink bot) to DeepSeek Harness (DSH)"
+        "en": "Bridge WeChat (iLink bot) to DeepSeek Harness (DSH)",
+        "zh": "把微信变成 DSH 的第二客户端：通过 iLink bot 桥接，在微信里与你的 agent 聊天，支持文字、图片、文件和语音双向传输，用 slash 命令管理会话、工作区、模型与权限；在 设置→WeChat 扫码登录即可使用。"
       }
     },
     {
@@ -111458,7 +111487,8 @@
         "en": "dsh-windows-mcp"
       },
       "description": {
-        "en": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge."
+        "en": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
+        "zh": "Windows 桌面自动化插件：通过官方 MCP 客户端桥接 CursorTouch/Windows-MCP，把截图、UI 自动化、鼠标键盘输入、剪贴板、进程与注册表操作接入 DSH。"
       }
     },
     {
@@ -113710,7 +113740,8 @@
         "en": "dshmarket"
       },
       "description": {
-        "en": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。"
+        "en": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。",
+        "zh": "DSH 内置可视化插件市场：浏览、搜索并一键安装社区插件，装完即用，免命令行。"
       }
     },
     {
@@ -113720,7 +113751,7 @@
         "zh": "安简技能包"
       },
       "description": {
-        "zh": "4 个技能的插件化打包：smart-charts、data-analysis-plus、data-analyst-pro、graphify"
+        "zh": "自建技能组合包（本机私有仓库托管）：随包内置 smart-charts（32种交互式图表）、data-analysis-plus（数据分析方法论）、data-analyst-pro（表格数据一键分析）、graphify（知识图谱生成）4 个技能，通过自定义插件索引实现插件页可见与版本更新提示。"
       },
       "repository": {
         "type": "git",
