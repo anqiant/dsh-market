@@ -113751,6 +113751,7 @@
         "zh": "安简技能包"
       },
       "description": {
+        "en": "Self-hosted skill packs bundle: ships 4 skills - smart-charts (32 interactive chart types), data-analysis-plus, data-analyst-pro and graphify; made visible in the plugin page via a custom plugin index.",
         "zh": "自建技能组合包（本机私有仓库托管）：随包内置 smart-charts（32种交互式图表）、data-analysis-plus（数据分析方法论）、data-analyst-pro（表格数据一键分析）、graphify（知识图谱生成）4 个技能，通过自定义插件索引实现插件页可见与版本更新提示。"
       },
       "repository": {
