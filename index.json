@@ -97,8 +97,7 @@
         "en": "@copylee/dsh-academic"
       },
       "description": {
-        "en": "DeepSeek Harness 学术插件：连接本机或在线的 Zotero 文库；多源论文检索（arXiv、OpenAlex、Crossref、PubMed、知网、Google Scholar 等）、阅读开放获取全文、获取引文、核验参考文献；内置文献综述、论文精读、写作润色、模拟审稿等学术技能。",
-        "zh": "学术写作助手插件：连接你的 Zotero 文献库，多源检索文献（arXiv、OpenAlex、Crossref、PubMed 等），阅读并提取全文要点、生成引用，直接在 DSH 里完成文献调研与学术写作全流程。"
+        "en": "DeepSeek Harness 学术插件：连接本机或在线的 Zotero 文库；多源论文检索（arXiv、OpenAlex、Crossref、PubMed、知网、Google Scholar 等）、阅读开放获取全文、获取引文、核验参考文献；内置文献综述、论文精读、写作润色、模拟审稿等学术技能。"
       }
     },
     {
@@ -613,8 +612,7 @@
         "en": "@linxin666/dsh-client-ui-skill-explorer"
       },
       "description": {
-        "en": "DSH skill center: browse loaded skills by source (bundled / project / user / custom / runtime), enable or disable, create and delete, in a web GUI panel.",
-        "zh": "DSH 技能中心面板：在网页 GUI 里按来源（内置/项目/用户/自定义/运行时）浏览已加载技能，支持启用、禁用、新建和删除，技能管理一目了然。"
+        "en": "DSH skill center: browse loaded skills by source (bundled / project / user / custom / runtime), enable or disable, create and delete, in a web GUI panel."
       }
     },
     {
@@ -1165,8 +1163,7 @@
         "en": "@liustack/modlens"
       },
       "description": {
-        "en": "Plug-in vision for text-only LLMs, powered by the free Antigravity CLI",
-        "zh": "为纯文本 LLM 提供视觉能力的插件视觉桥：读取本地图片或网页截图，返回布局、文字转录与要点摘要，让不会看图的模型也能理解图片内容。基于免费的 Antigravity CLI，无需额外 API Key。"
+        "en": "Plug-in vision for text-only LLMs, powered by the free Antigravity CLI"
       }
     },
     {
@@ -2218,8 +2215,7 @@
         "en": "@michengai/dsh-archive-manager"
       },
       "description": {
-        "en": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs.",
-        "zh": "会话归档管理器：归档、恢复、收藏和彻底删除会话，并可诊断损坏的会话日志，帮你的会话列表保持整洁。"
+        "en": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs."
       }
     },
     {
@@ -3469,56 +3465,7 @@
         "en": "@michengai/dsh-skills-manager"
       },
       "description": {
-        "en": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
-        "zh": "DSH 技能管理器：在 DeepSeek Harness 中统一、安全地加载和管理本地 Agent Skills，避免手动改配置文件。"
-      }
-    },
-    {
-      "name": "@tt-a1i/archify-dsh",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1786698748,
-          "source": {
-            "type": "npm",
-            "package": "@tt-a1i/archify-dsh",
-            "version": "0.1.0"
-          }
-        },
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1791133803,
-          "source": {
-            "type": "npm",
-            "package": "@tt-a1i/archify-dsh",
-            "version": "1.0.0"
-          }
-        },
-        {
-          "version": "1.1.0",
-          "publishTimestamp": 1794155327,
-          "source": {
-            "type": "npm",
-            "package": "@tt-a1i/archify-dsh",
-            "version": "1.1.0"
-          }
-        },
-        {
-          "version": "1.2.0",
-          "publishTimestamp": 1795400050,
-          "source": {
-            "type": "npm",
-            "package": "@tt-a1i/archify-dsh",
-            "version": "1.2.0"
-          }
-        }
-      ],
-      "title": {
-        "en": "@tt-a1i/archify-dsh"
-      },
-      "description": {
-        "en": "Opt-in DeepSeek Harness Skill-only bundle for the Archify architecture-diagram skill.",
-        "zh": "Archify 架构图技能的可选 DSH skill-only bundle（选择性安装）：把 Archify 的架构图绘制技能随包带入 DSH，供需要画系统架构图的用户按需启用。"
+        "en": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH"
       }
     },
     {
@@ -3991,14 +3938,37 @@
           "engines": {
             "dsh": ">=0.2.2-rc.3 <0.3.0-0"
           }
+        },
+        {
+          "version": "2.0.0",
+          "publishTimestamp": 1796030725,
+          "source": {
+            "type": "npm",
+            "package": "@twinsearth/ai-prison-dsh-plugin",
+            "version": "2.0.0"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0-0"
+          }
+        },
+        {
+          "version": "2.0.2",
+          "publishTimestamp": 1796037274,
+          "source": {
+            "type": "npm",
+            "package": "@twinsearth/ai-prison-dsh-plugin",
+            "version": "2.0.2"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0-0"
+          }
         }
       ],
       "title": {
         "en": "@twinsearth/ai-prison-dsh-plugin"
       },
       "description": {
-        "en": "AI Prison for DSH: ten governance tools wrapping the aiprison CLI (levels, status, watchdog status, demo, drill, inspect, verify, repair-tail, watchdog bridge, version visibility) plus a panel for the L0–L5 matrix, the audit-chain state and what each rele",
-        "zh": "AI Prison 治理插件：10 个治理工具封装 aiprison CLI（等级、状态、看门狗、演练、审计链校验、修复等），附带 L0-L5 惩戒矩阵面板与审计链状态展示，为 AI agent 提供模拟惩戒与恢复治理。"
+        "en": "AI Prison for DSH: ten governance tools wrapping the aiprison CLI (levels, status, watchdog status, demo, drill, inspect, verify, repair-tail, watchdog bridge, version visibility) plus a panel for the L0–L5 matrix, the audit-chain state and what each rele"
       }
     },
     {
@@ -4717,14 +4687,25 @@
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.2.3-0"
           }
+        },
+        {
+          "version": "2.32.2",
+          "publishTimestamp": 1796032850,
+          "source": {
+            "type": "npm",
+            "package": "@v587d/capital-generation",
+            "version": "2.32.2"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.3-0"
+          }
         }
       ],
       "title": {
         "en": "@v587d/capital-generation"
       },
       "description": {
-        "en": "Capital Generation：面向中国散户的 AI 投资助手插件",
-        "zh": "面向中国散户的 A股/港股/美股 AI 投研插件：安装后新会话多出「自动模式/行情专家/资讯专员」三种模式，用自然语言查行情、财务、公告与新闻，自动完成取数、数据质检、资料检索与图表，给出带来源的研究结论；含 CapGen 投研自动化。不代交易、不保证数据准确，建议独立 profile 运行。"
+        "en": "Capital Generation：面向中国散户的 AI 投资助手插件"
       }
     },
     {
@@ -4951,8 +4932,7 @@
         "en": "@vectorize-io/hindsight-coding-agents"
       },
       "description": {
-        "en": "Reflect-only Hindsight long-term memory for coding agents (harness-pluggable: opencode, …), with automatic background ingestion (no setup CLI).",
-        "zh": "Hindsight 长期记忆插件（仅反思模式）：为 coding agent 提供跨会话的长期记忆，后台自动摄取会话历史，无需额外配置，支持 opencode 等多种 harness 接入。"
+        "en": "Reflect-only Hindsight long-term memory for coding agents (harness-pluggable: opencode, …), with automatic background ingestion (no setup CLI)."
       }
     },
     {
@@ -6142,8 +6122,7 @@
         "en": "@xmanrui/dsh-im"
       },
       "description": {
-        "en": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, and QQ to DSH.",
-        "zh": "多平台即时通讯接入插件：把 Telegram、WhatsApp、Slack、Discord、Matrix、微信、飞书、企业微信、钉钉、QQ 等 10 个平台桥接到 DSH，在聊天软件里直接和你的 agent 对话。"
+        "en": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, and QQ to DSH."
       }
     },
     {
@@ -6256,14 +6235,22 @@
             "package": "@zilliz/memsearch-dsh",
             "version": "0.1.11"
           }
+        },
+        {
+          "version": "0.1.12",
+          "publishTimestamp": 1796024351,
+          "source": {
+            "type": "npm",
+            "package": "@zilliz/memsearch-dsh",
+            "version": "0.1.12"
+          }
         }
       ],
       "title": {
         "en": "@zilliz/memsearch-dsh"
       },
       "description": {
-        "en": "MemSearch plugin for DeepSeek Harness: shared markdown memory across agents, with capture, on-demand recall, memory-recall skill, and a skill-candidate review panel.",
-        "zh": "MemSearch 记忆插件：跨 agent 共享的 markdown 记忆库，支持自动捕获、按需召回、memory-recall 技能和技能候选审核面板，让多个 agent 共享同一份项目记忆。"
+        "en": "MemSearch plugin for DeepSeek Harness: shared markdown memory across agents, with capture, on-demand recall, memory-recall skill, and a skill-candidate review panel."
       }
     },
     {
@@ -98437,14 +98424,1192 @@
             "package": "billion-context",
             "version": "0.0.12456-pr.7983.6736a24"
           }
+        },
+        {
+          "version": "0.0.12459-pr.7915.bd687a3",
+          "publishTimestamp": 1795976494,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12459-pr.7915.bd687a3"
+          }
+        },
+        {
+          "version": "0.0.12460-pr.7916.2b29257",
+          "publishTimestamp": 1795976556,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12460-pr.7916.2b29257"
+          }
+        },
+        {
+          "version": "0.0.12461-pr.7908.24128eb",
+          "publishTimestamp": 1795976907,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12461-pr.7908.24128eb"
+          }
+        },
+        {
+          "version": "0.0.12463-pr.7916.0911f0b",
+          "publishTimestamp": 1795978383,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12463-pr.7916.0911f0b"
+          }
+        },
+        {
+          "version": "0.0.12464-pr.7822.060ef54",
+          "publishTimestamp": 1795978420,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12464-pr.7822.060ef54"
+          }
+        },
+        {
+          "version": "0.0.12471-pr.7900.54f7dc4",
+          "publishTimestamp": 1795981202,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12471-pr.7900.54f7dc4"
+          }
+        },
+        {
+          "version": "0.0.12473-pr.7834.bcad62d",
+          "publishTimestamp": 1795982059,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12473-pr.7834.bcad62d"
+          }
+        },
+        {
+          "version": "0.0.12477-pr.7332.ebd73ff",
+          "publishTimestamp": 1795985724,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12477-pr.7332.ebd73ff"
+          }
+        },
+        {
+          "version": "0.0.12478-pr.7789.74b4981",
+          "publishTimestamp": 1795986201,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12478-pr.7789.74b4981"
+          }
+        },
+        {
+          "version": "0.0.12479-pr.7262.39ed22f",
+          "publishTimestamp": 1795986758,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12479-pr.7262.39ed22f"
+          }
+        },
+        {
+          "version": "0.0.12480-pr.7776.c4940e5",
+          "publishTimestamp": 1795987066,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12480-pr.7776.c4940e5"
+          }
+        },
+        {
+          "version": "0.0.12481-pr.7822.334062a",
+          "publishTimestamp": 1795987970,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12481-pr.7822.334062a"
+          }
+        },
+        {
+          "version": "0.0.12482-pr.6983.49e03d6",
+          "publishTimestamp": 1795988511,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12482-pr.6983.49e03d6"
+          }
+        },
+        {
+          "version": "0.0.12483-pr.7756.6387781",
+          "publishTimestamp": 1795988587,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12483-pr.7756.6387781"
+          }
+        },
+        {
+          "version": "0.0.12484-pr.7730.6b06a4e",
+          "publishTimestamp": 1795989177,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12484-pr.7730.6b06a4e"
+          }
+        },
+        {
+          "version": "0.0.12486-pr.7730.f71533a",
+          "publishTimestamp": 1795989890,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12486-pr.7730.f71533a"
+          }
+        },
+        {
+          "version": "0.0.12487-pr.6904.dfccc74",
+          "publishTimestamp": 1795990415,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12487-pr.6904.dfccc74"
+          }
+        },
+        {
+          "version": "0.0.12488-pr.6926.ba4a729",
+          "publishTimestamp": 1795990518,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12488-pr.6926.ba4a729"
+          }
+        },
+        {
+          "version": "0.0.12489-pr.7670.aa41426",
+          "publishTimestamp": 1795991251,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12489-pr.7670.aa41426"
+          }
+        },
+        {
+          "version": "0.0.12492-pr.6990.71fe956",
+          "publishTimestamp": 1795992614,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12492-pr.6990.71fe956"
+          }
+        },
+        {
+          "version": "0.0.12491-pr.7834.f27a396",
+          "publishTimestamp": 1795992673,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12491-pr.7834.f27a396"
+          }
+        },
+        {
+          "version": "0.0.12493-pr.6990.2197dc0",
+          "publishTimestamp": 1795992897,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12493-pr.6990.2197dc0"
+          }
+        },
+        {
+          "version": "0.0.12494-pr.6952.6da9596",
+          "publishTimestamp": 1795993148,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12494-pr.6952.6da9596"
+          }
+        },
+        {
+          "version": "0.0.12495-pr.6948.9893c74",
+          "publishTimestamp": 1795993590,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12495-pr.6948.9893c74"
+          }
+        },
+        {
+          "version": "0.0.12496-pr.7989.09ab919",
+          "publishTimestamp": 1795994787,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12496-pr.7989.09ab919"
+          }
+        },
+        {
+          "version": "0.0.12497-pr.6120.e8c04a1",
+          "publishTimestamp": 1795995407,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12497-pr.6120.e8c04a1"
+          }
+        },
+        {
+          "version": "0.0.12499-pr.6074.e609176",
+          "publishTimestamp": 1795996021,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12499-pr.6074.e609176"
+          }
+        },
+        {
+          "version": "0.0.12498-pr.7989.fba38c7",
+          "publishTimestamp": 1795996044,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12498-pr.7989.fba38c7"
+          }
+        },
+        {
+          "version": "0.0.12501-pr.6902.2894e5c",
+          "publishTimestamp": 1795996864,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12501-pr.6902.2894e5c"
+          }
+        },
+        {
+          "version": "0.0.12502-pr.5944.861d013",
+          "publishTimestamp": 1795999149,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12502-pr.5944.861d013"
+          }
+        },
+        {
+          "version": "0.0.12503-pr.5877.462b564",
+          "publishTimestamp": 1795999852,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12503-pr.5877.462b564"
+          }
+        },
+        {
+          "version": "0.0.12505-pr.5800.ce1e7f3",
+          "publishTimestamp": 1796002088,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12505-pr.5800.ce1e7f3"
+          }
+        },
+        {
+          "version": "0.0.1352-master.c18f6b7",
+          "publishTimestamp": 1796005797,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.1352-master.c18f6b7"
+          }
+        },
+        {
+          "version": "0.0.12508-pr.7989.cd49ebf",
+          "publishTimestamp": 1796007573,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12508-pr.7989.cd49ebf"
+          }
+        },
+        {
+          "version": "0.0.12514-pr.8001.add45b9",
+          "publishTimestamp": 1796011329,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12514-pr.8001.add45b9"
+          }
+        },
+        {
+          "version": "0.0.12515-pr.7955.46789ea",
+          "publishTimestamp": 1796011365,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12515-pr.7955.46789ea"
+          }
+        },
+        {
+          "version": "0.0.12516-pr.8001.5d92375",
+          "publishTimestamp": 1796011645,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12516-pr.8001.5d92375"
+          }
+        },
+        {
+          "version": "0.0.12518-pr.7834.8e96fa1",
+          "publishTimestamp": 1796013510,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12518-pr.7834.8e96fa1"
+          }
+        },
+        {
+          "version": "0.0.12520-pr.7756.8b8bf51",
+          "publishTimestamp": 1796015482,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12520-pr.7756.8b8bf51"
+          }
+        },
+        {
+          "version": "0.0.12525-pr.8008.2bb4f5c",
+          "publishTimestamp": 1796016971,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12525-pr.8008.2bb4f5c"
+          }
+        },
+        {
+          "version": "0.0.12527-pr.8009.4f01c60",
+          "publishTimestamp": 1796017762,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12527-pr.8009.4f01c60"
+          }
+        },
+        {
+          "version": "0.0.12529-pr.8008.4283f49",
+          "publishTimestamp": 1796018013,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12529-pr.8008.4283f49"
+          }
+        },
+        {
+          "version": "0.0.12532-pr.8009.b30ccca",
+          "publishTimestamp": 1796018347,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12532-pr.8009.b30ccca"
+          }
+        },
+        {
+          "version": "0.0.12534-pr.7623.e2102aa",
+          "publishTimestamp": 1796019382,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12534-pr.7623.e2102aa"
+          }
+        },
+        {
+          "version": "0.0.12535-pr.7518.f151104",
+          "publishTimestamp": 1796019731,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12535-pr.7518.f151104"
+          }
+        },
+        {
+          "version": "0.0.12543-pr.8022.651165e",
+          "publishTimestamp": 1796022515,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12543-pr.8022.651165e"
+          }
+        },
+        {
+          "version": "0.0.12545-pr.7544.8d89c27",
+          "publishTimestamp": 1796022731,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12545-pr.7544.8d89c27"
+          }
+        },
+        {
+          "version": "0.0.12547-pr.7283.4d11204",
+          "publishTimestamp": 1796022908,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12547-pr.7283.4d11204"
+          }
+        },
+        {
+          "version": "0.0.12546-pr.8024.548cb35",
+          "publishTimestamp": 1796023023,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12546-pr.8024.548cb35"
+          }
+        },
+        {
+          "version": "0.0.12550-pr.8022.35c97da",
+          "publishTimestamp": 1796023461,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12550-pr.8022.35c97da"
+          }
+        },
+        {
+          "version": "0.0.12551-pr.8024.0543bec",
+          "publishTimestamp": 1796023626,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12551-pr.8024.0543bec"
+          }
+        },
+        {
+          "version": "0.0.12554-pr.7152.94327e7",
+          "publishTimestamp": 1796024671,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12554-pr.7152.94327e7"
+          }
+        },
+        {
+          "version": "0.0.12555-pr.8022.7d4fcf7",
+          "publishTimestamp": 1796024898,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12555-pr.8022.7d4fcf7"
+          }
+        },
+        {
+          "version": "0.0.12556-pr.8028.d941776",
+          "publishTimestamp": 1796025266,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12556-pr.8028.d941776"
+          }
+        },
+        {
+          "version": "0.0.12559-pr.8028.2b9d7b2",
+          "publishTimestamp": 1796026400,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12559-pr.8028.2b9d7b2"
+          }
+        },
+        {
+          "version": "0.0.12560-pr.7983.c9d0a6e",
+          "publishTimestamp": 1796026728,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12560-pr.7983.c9d0a6e"
+          }
+        },
+        {
+          "version": "0.0.12561-pr.7983.c6cc66d",
+          "publishTimestamp": 1796027023,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12561-pr.7983.c6cc66d"
+          }
+        },
+        {
+          "version": "0.0.12562-pr.8028.e2b7452",
+          "publishTimestamp": 1796027263,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12562-pr.8028.e2b7452"
+          }
+        },
+        {
+          "version": "0.0.12564-pr.7983.309b6b9",
+          "publishTimestamp": 1796028167,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12564-pr.7983.309b6b9"
+          }
+        },
+        {
+          "version": "0.0.12565-pr.6951.0489cb3",
+          "publishTimestamp": 1796029295,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12565-pr.6951.0489cb3"
+          }
+        },
+        {
+          "version": "0.0.12566-pr.7983.1481fe9",
+          "publishTimestamp": 1796029317,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12566-pr.7983.1481fe9"
+          }
+        },
+        {
+          "version": "0.0.12567-pr.7983.63f90ad",
+          "publishTimestamp": 1796029777,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12567-pr.7983.63f90ad"
+          }
+        },
+        {
+          "version": "0.0.12568-pr.8034.7cde467",
+          "publishTimestamp": 1796030281,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12568-pr.8034.7cde467"
+          }
+        },
+        {
+          "version": "0.0.12569-pr.8034.ef218ed",
+          "publishTimestamp": 1796030571,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12569-pr.8034.ef218ed"
+          }
+        },
+        {
+          "version": "0.0.12570-pr.7983.5b8c925",
+          "publishTimestamp": 1796030675,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12570-pr.7983.5b8c925"
+          }
+        },
+        {
+          "version": "0.0.12571-pr.8035.f5e4fde",
+          "publishTimestamp": 1796030876,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12571-pr.8035.f5e4fde"
+          }
+        },
+        {
+          "version": "0.0.12573-pr.8036.7a1b090",
+          "publishTimestamp": 1796031165,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12573-pr.8036.7a1b090"
+          }
+        },
+        {
+          "version": "0.0.12576-pr.8034.51edab4",
+          "publishTimestamp": 1796031340,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12576-pr.8034.51edab4"
+          }
+        },
+        {
+          "version": "0.0.12577-pr.8035.a485456",
+          "publishTimestamp": 1796032209,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12577-pr.8035.a485456"
+          }
+        },
+        {
+          "version": "0.0.12578-pr.6527.eea49a9",
+          "publishTimestamp": 1796032853,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12578-pr.6527.eea49a9"
+          }
+        },
+        {
+          "version": "0.0.12579-pr.6292.27c3785",
+          "publishTimestamp": 1796033204,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12579-pr.6292.27c3785"
+          }
+        },
+        {
+          "version": "0.0.12580-pr.8039.9dd9214",
+          "publishTimestamp": 1796033349,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12580-pr.8039.9dd9214"
+          }
+        },
+        {
+          "version": "0.0.12581-pr.8036.93196f4",
+          "publishTimestamp": 1796034849,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12581-pr.8036.93196f4"
+          }
+        },
+        {
+          "version": "0.0.12582-pr.8040.e96076c",
+          "publishTimestamp": 1796035867,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12582-pr.8040.e96076c"
+          }
+        },
+        {
+          "version": "0.0.12583-pr.6301.ab2812a",
+          "publishTimestamp": 1796036115,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12583-pr.6301.ab2812a"
+          }
+        },
+        {
+          "version": "0.0.12586-pr.7670.654a391",
+          "publishTimestamp": 1796040145,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12586-pr.7670.654a391"
+          }
+        },
+        {
+          "version": "0.0.12587-pr.7983.f2c4d5a",
+          "publishTimestamp": 1796045697,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12587-pr.7983.f2c4d5a"
+          }
+        },
+        {
+          "version": "0.0.1353-master.c555063",
+          "publishTimestamp": 1796045954,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.1353-master.c555063"
+          }
+        },
+        {
+          "version": "0.0.12588-pr.8028.5f29c09",
+          "publishTimestamp": 1796047774,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12588-pr.8028.5f29c09"
+          }
+        },
+        {
+          "version": "0.0.12589-pr.7983.bff7826",
+          "publishTimestamp": 1796047952,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12589-pr.7983.bff7826"
+          }
+        },
+        {
+          "version": "0.0.1354-master.bc0d6e9",
+          "publishTimestamp": 1796051150,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.1354-master.bc0d6e9"
+          }
+        },
+        {
+          "version": "0.0.12593-pr.4790.2de78a7",
+          "publishTimestamp": 1796054421,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12593-pr.4790.2de78a7"
+          }
+        },
+        {
+          "version": "0.0.12596-pr.4790.59f87b3",
+          "publishTimestamp": 1796056334,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12596-pr.4790.59f87b3"
+          }
+        },
+        {
+          "version": "0.0.12597-pr.5650.2aa5144",
+          "publishTimestamp": 1796056762,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12597-pr.5650.2aa5144"
+          }
+        },
+        {
+          "version": "0.0.12600-pr.5545.e384952",
+          "publishTimestamp": 1796057145,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12600-pr.5545.e384952"
+          }
+        },
+        {
+          "version": "0.0.12601-pr.7983.d85abe7",
+          "publishTimestamp": 1796058030,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12601-pr.7983.d85abe7"
+          }
+        },
+        {
+          "version": "0.0.12602-pr.5681.b8cd437",
+          "publishTimestamp": 1796058089,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12602-pr.5681.b8cd437"
+          }
+        },
+        {
+          "version": "0.0.12604-pr.8048.a2abcd9",
+          "publishTimestamp": 1796058507,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12604-pr.8048.a2abcd9"
+          }
+        },
+        {
+          "version": "0.0.12605-pr.6142.4ff5f17",
+          "publishTimestamp": 1796058640,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12605-pr.6142.4ff5f17"
+          }
+        },
+        {
+          "version": "0.0.12606-pr.8049.f01aff9",
+          "publishTimestamp": 1796058698,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12606-pr.8049.f01aff9"
+          }
+        },
+        {
+          "version": "0.0.12609-pr.6686.fc63a53",
+          "publishTimestamp": 1796059734,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12609-pr.6686.fc63a53"
+          }
+        },
+        {
+          "version": "0.0.12611-pr.8055.30b59bb",
+          "publishTimestamp": 1796060140,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12611-pr.8055.30b59bb"
+          }
+        },
+        {
+          "version": "0.0.12610-pr.6760.15aa9cf",
+          "publishTimestamp": 1796060455,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12610-pr.6760.15aa9cf"
+          }
+        },
+        {
+          "version": "0.0.12613-pr.6771.16c0882",
+          "publishTimestamp": 1796060852,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12613-pr.6771.16c0882"
+          }
+        },
+        {
+          "version": "0.0.12614-pr.8055.cf46935",
+          "publishTimestamp": 1796061162,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12614-pr.8055.cf46935"
+          }
+        },
+        {
+          "version": "0.0.12616-pr.8048.60f99ac",
+          "publishTimestamp": 1796061632,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12616-pr.8048.60f99ac"
+          }
+        },
+        {
+          "version": "0.0.12615-pr.8055.ef254f1",
+          "publishTimestamp": 1796061785,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12615-pr.8055.ef254f1"
+          }
+        },
+        {
+          "version": "0.0.12617-pr.8056.ea961e4",
+          "publishTimestamp": 1796062724,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12617-pr.8056.ea961e4"
+          }
+        },
+        {
+          "version": "0.0.12620-pr.8055.515d24e",
+          "publishTimestamp": 1796064485,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12620-pr.8055.515d24e"
+          }
+        },
+        {
+          "version": "0.0.12619-pr.8055.517c864",
+          "publishTimestamp": 1796064796,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12619-pr.8055.517c864"
+          }
+        },
+        {
+          "version": "0.0.12622-pr.8056.5ca2663",
+          "publishTimestamp": 1796065362,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12622-pr.8056.5ca2663"
+          }
+        },
+        {
+          "version": "0.0.12624-pr.8055.d0fb607",
+          "publishTimestamp": 1796065401,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12624-pr.8055.d0fb607"
+          }
+        },
+        {
+          "version": "0.0.12626-pr.6305.fa6cb48",
+          "publishTimestamp": 1796066065,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12626-pr.6305.fa6cb48"
+          }
+        },
+        {
+          "version": "0.0.12627-pr.8055.1e0d2cd",
+          "publishTimestamp": 1796066850,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12627-pr.8055.1e0d2cd"
+          }
+        },
+        {
+          "version": "0.0.12628-pr.8060.23e3812",
+          "publishTimestamp": 1796067918,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12628-pr.8060.23e3812"
+          }
+        },
+        {
+          "version": "0.0.12629-pr.6467.b93ba13",
+          "publishTimestamp": 1796067959,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12629-pr.6467.b93ba13"
+          }
+        },
+        {
+          "version": "0.0.12630-pr.8055.897ec18",
+          "publishTimestamp": 1796068459,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12630-pr.8055.897ec18"
+          }
+        },
+        {
+          "version": "0.0.12631-pr.8055.80607cf",
+          "publishTimestamp": 1796069165,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12631-pr.8055.80607cf"
+          }
+        },
+        {
+          "version": "0.0.12632-pr.6852.9147324",
+          "publishTimestamp": 1796069541,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12632-pr.6852.9147324"
+          }
+        },
+        {
+          "version": "0.0.12633-pr.8055.6357138",
+          "publishTimestamp": 1796069640,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12633-pr.8055.6357138"
+          }
+        },
+        {
+          "version": "0.0.12634-pr.8055.5fcaf4c",
+          "publishTimestamp": 1796070324,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12634-pr.8055.5fcaf4c"
+          }
+        },
+        {
+          "version": "0.0.12635-pr.8055.b21578f",
+          "publishTimestamp": 1796070369,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12635-pr.8055.b21578f"
+          }
+        },
+        {
+          "version": "0.0.12637-pr.7789.74d7b53",
+          "publishTimestamp": 1796071610,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12637-pr.7789.74d7b53"
+          }
+        },
+        {
+          "version": "0.0.12638-pr.7822.307bc4b",
+          "publishTimestamp": 1796072465,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12638-pr.7822.307bc4b"
+          }
+        },
+        {
+          "version": "0.0.12639-pr.8064.da469e7",
+          "publishTimestamp": 1796072788,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12639-pr.8064.da469e7"
+          }
+        },
+        {
+          "version": "0.0.12641-pr.7756.5ce23b4",
+          "publishTimestamp": 1796074558,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12641-pr.7756.5ce23b4"
+          }
+        },
+        {
+          "version": "0.0.12642-pr.7756.419f8bb",
+          "publishTimestamp": 1796076013,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12642-pr.7756.419f8bb"
+          }
+        },
+        {
+          "version": "0.0.12643-pr.8064.b8897bb",
+          "publishTimestamp": 1796076037,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12643-pr.8064.b8897bb"
+          }
+        },
+        {
+          "version": "0.0.12645-pr.8066.17d3207",
+          "publishTimestamp": 1796081514,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12645-pr.8066.17d3207"
+          }
+        },
+        {
+          "version": "0.0.12646-pr.8066.278d655",
+          "publishTimestamp": 1796082986,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12646-pr.8066.278d655"
+          }
+        },
+        {
+          "version": "0.0.12647-pr.5835.1f06618",
+          "publishTimestamp": 1796083031,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12647-pr.5835.1f06618"
+          }
+        },
+        {
+          "version": "0.0.12648-pr.5748.dff1ccb",
+          "publishTimestamp": 1796083409,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12648-pr.5748.dff1ccb"
+          }
+        },
+        {
+          "version": "0.0.12649-pr.5748.9431a7e",
+          "publishTimestamp": 1796084679,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12649-pr.5748.9431a7e"
+          }
+        },
+        {
+          "version": "0.0.12650-pr.5835.a49a57b",
+          "publishTimestamp": 1796084954,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12650-pr.5835.a49a57b"
+          }
+        },
+        {
+          "version": "0.0.12651-pr.5676.6d711a8",
+          "publishTimestamp": 1796085966,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12651-pr.5676.6d711a8"
+          }
+        },
+        {
+          "version": "0.0.12652-pr.5668.47859fd",
+          "publishTimestamp": 1796086535,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12652-pr.5668.47859fd"
+          }
+        },
+        {
+          "version": "0.0.12653-pr.5662.3bfc207",
+          "publishTimestamp": 1796086715,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12653-pr.5662.3bfc207"
+          }
+        },
+        {
+          "version": "0.0.12655-pr.8056.4119c07",
+          "publishTimestamp": 1796087631,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12655-pr.8056.4119c07"
+          }
+        },
+        {
+          "version": "0.0.12654-pr.8055.49af228",
+          "publishTimestamp": 1796087653,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12654-pr.8055.49af228"
+          }
+        },
+        {
+          "version": "0.0.12656-pr.8055.c7dfe6d",
+          "publishTimestamp": 1796091807,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.12656-pr.8055.c7dfe6d"
+          }
+        },
+        {
+          "version": "0.0.1355-master.05e2f3b",
+          "publishTimestamp": 1796092027,
+          "source": {
+            "type": "npm",
+            "package": "billion-context",
+            "version": "0.0.1355-master.05e2f3b"
+          }
         }
       ],
       "title": {
         "en": "billion-context"
       },
       "description": {
-        "en": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all",
-        "zh": "上下文压缩插件：让 100K 小窗口也能跑超长任务——token 节省约 5 倍，单会话可持续数月（数十亿 token），并提供压缩质量对账；适用于所有 agent（pi、OpenCode、Codex、Claude Code 等）。"
+        "en": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all"
       }
     },
     {
@@ -98473,8 +99638,7 @@
         "en": "dsh-aris"
       },
       "description": {
-        "en": "ARIS research-workflow skills as a DeepSeek Harness bundle: 82 skills plus cross-model adversarial review through Codex.",
-        "zh": "ARIS 科研工作流技能包（bundle 形态）：把 82 个科研技能带入 DSH，覆盖文献综述、idea 生成、实验、写作与投稿，并支持通过 Codex 做跨模型对抗式审稿。"
+        "en": "ARIS research-workflow skills as a DeepSeek Harness bundle: 82 skills plus cross-model adversarial review through Codex."
       }
     },
     {
@@ -98893,8 +100057,7 @@
         "en": "dsh-better-sidebar"
       },
       "description": {
-        "en": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers",
-        "zh": "侧边栏增强插件：把文件树、编辑器、变更列表、任务和侧聊整合进一列侧边栏，且每个会话独立一套；在 设置→Side card 配置，并向其他插件开放侧边栏标签页与文件查看器注册服务。"
+        "en": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers"
       }
     },
     {
@@ -99649,8 +100812,7 @@
         "en": "dsh-chat-link-actions"
       },
       "description": {
-        "en": "Right-click any attachment or path in the DSH transcript and hand it to your own action: send it to a WeChat contact, open it in Chrome, or whatever you configure. One right-click, any entry point; menus are drawn in the app's own style, never the system ",
-        "zh": "聊天右键动作插件：在会话记录里右键任意附件或文件路径，按你自己的配置处理——发给微信联系人、用 Chrome 打开等；菜单跟随应用风格，一次右键接通任意入口。"
+        "en": "Right-click any attachment or path in the DSH transcript and hand it to your own action: send it to a WeChat contact, open it in Chrome, or whatever you configure. One right-click, any entry point; menus are drawn in the app's own style, never the system "
       }
     },
     {
@@ -101296,14 +102458,37 @@
           "engines": {
             "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
           }
+        },
+        {
+          "version": "0.89.0",
+          "publishTimestamp": 1796024487,
+          "source": {
+            "type": "npm",
+            "package": "dsh-context",
+            "version": "0.89.0"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+          }
+        },
+        {
+          "version": "0.90.0",
+          "publishTimestamp": 1796087439,
+          "source": {
+            "type": "npm",
+            "package": "dsh-context",
+            "version": "0.90.0"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+          }
         }
       ],
       "title": {
         "en": "dsh-context"
       },
       "description": {
-        "en": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
-        "zh": "上下文洞察与管理插件：提供上下文仪表盘和 context 命令，直观查看当前上下文的构成与演变，帮助理解和优化 token 用量。"
+        "en": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves."
       }
     },
     {
@@ -102829,14 +104014,37 @@
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.4.0-0"
           }
+        },
+        {
+          "version": "0.9.93",
+          "publishTimestamp": 1796037948,
+          "source": {
+            "type": "npm",
+            "package": "dsh-free-search",
+            "version": "0.9.93"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.9.94",
+          "publishTimestamp": 1796047843,
+          "source": {
+            "type": "npm",
+            "package": "dsh-free-search",
+            "version": "0.9.94"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
         }
       ],
       "title": {
         "en": "dsh-free-search"
       },
       "description": {
-        "en": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/",
-        "zh": "DSH 免费网页搜索插件：聚合 42 个搜索引擎（Bing、DuckDuckGo、SearXNG、Exa、Tavily、Brave、百度、知乎、秘塔等，多数免 Key），支持搜索与网页抓取，无需 API Key 即可用。"
+        "en": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
       }
     },
     {
@@ -103792,14 +105000,37 @@
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
           }
+        },
+        {
+          "version": "0.5.57",
+          "publishTimestamp": 1795977143,
+          "source": {
+            "type": "npm",
+            "package": "dsh-mnemon",
+            "version": "0.5.57"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.5.58",
+          "publishTimestamp": 1796063367,
+          "source": {
+            "type": "npm",
+            "package": "dsh-mnemon",
+            "version": "0.5.58"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+          }
         }
       ],
       "title": {
         "en": "dsh-mnemon"
       },
       "description": {
-        "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
-        "zh": "可组合的视图式上下文插件：可插拔的记忆来源与策略，开箱即用提供分层记忆与自进化技能，把散落的上下文组织成可检索的视图。"
+        "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box."
       }
     },
     {
@@ -105940,14 +107171,73 @@
           "engines": {
             "dsh": ">=0.2.0-0"
           }
+        },
+        {
+          "version": "0.5.145",
+          "publishTimestamp": 1796024618,
+          "source": {
+            "type": "npm",
+            "package": "dsh-mobile-plugin",
+            "version": "0.5.145"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        },
+        {
+          "version": "0.5.146",
+          "publishTimestamp": 1796037523,
+          "source": {
+            "type": "npm",
+            "package": "dsh-mobile-plugin",
+            "version": "0.5.146"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        },
+        {
+          "version": "0.5.147",
+          "publishTimestamp": 1796050066,
+          "source": {
+            "type": "npm",
+            "package": "dsh-mobile-plugin",
+            "version": "0.5.147"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        },
+        {
+          "version": "0.5.148",
+          "publishTimestamp": 1796054546,
+          "source": {
+            "type": "npm",
+            "package": "dsh-mobile-plugin",
+            "version": "0.5.148"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        },
+        {
+          "version": "0.5.149",
+          "publishTimestamp": 1796063128,
+          "source": {
+            "type": "npm",
+            "package": "dsh-mobile-plugin",
+            "version": "0.5.149"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
         }
       ],
       "title": {
         "en": "dsh-mobile-plugin"
       },
       "description": {
-        "en": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)",
-        "zh": "DSH 移动端配套插件：提供手机 App 使用的 /api/mobile/v1 移动 API 与中继客户端（desktop profile 构建，dsh 0.2.x），让你在手机上远程访问桌面端的 DSH。"
+        "en": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)"
       }
     },
     {
@@ -105976,8 +107266,7 @@
         "en": "dsh-our-free-model"
       },
       "description": {
-        "en": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 CodeArts、CodeBuddy、WorkBuddy、LobsterAI、Qoder、TRAE、Cline、Loomy、Raccoon、MiniMax、ZCode、Gemini 十三个账号渠道（原有匿名免费通道保留）（登录、账号池、积分领取、本地 OpenAI 网关与局域",
-        "zh": "Our Free Model —— DSH 装完即用的免费模型聚合：无需注册 API Key，直接使用 DeepSeek V4.1 Flash、Kimi K3 等当前热门模型；底层对接 EAC 协议池（2.0 版），汇入 CodeArts、CodeBuddy、LobsterAI、Qoder、TRAE、Cline、MiniMax 等十余种工具账号池，原生 OpenAI 兼容接口。"
+        "en": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 CodeArts、CodeBuddy、WorkBuddy、LobsterAI、Qoder、TRAE、Cline、Loomy、Raccoon、MiniMax、ZCode、Gemini 十三个账号渠道（原有匿名免费通道保留）（登录、账号池、积分领取、本地 OpenAI 网关与局域"
       }
     },
     {
@@ -106864,8 +108153,7 @@
         "en": "dsh-ppt"
       },
       "description": {
-        "en": "DeepSeek Harness 大师级演示文稿引擎与 16:9 胶片灯箱工作台：支持 1:1 套用公司固定模板（保留 PowerPoint 母版视图可编辑原生 slideMaster + 自动安全区与深浅对比度适配）、41 种双端原生可编辑图谱、三模权威深研与 SLOP-01..15 自修、企业品牌宪章锁、24 主题 / 20 范本、整卡联动动效与逆向 Office/QA/双语包导出，一键交付离线 HTML + PPTX。",
-        "zh": "DSH 演示文稿大师（PPT 四合一）：生成 16:9 幻灯片与工作台，支持套用真实 PowerPoint 母版（原生可编辑 slideMaster）、自动补全与无障碍对比度净化、41 种双原生可编辑图套件与专业模板，内置 SLOP 合规审查，输出 HTML + PPTX 双格式。"
+        "en": "DeepSeek Harness 大师级演示文稿引擎与 16:9 胶片灯箱工作台：支持 1:1 套用公司固定模板（保留 PowerPoint 母版视图可编辑原生 slideMaster + 自动安全区与深浅对比度适配）、41 种双端原生可编辑图谱、三模权威深研与 SLOP-01..15 自修、企业品牌宪章锁、24 主题 / 20 范本、整卡联动动效与逆向 Office/QA/双语包导出，一键交付离线 HTML + PPTX。"
       }
     },
     {
@@ -108076,14 +109364,31 @@
             "package": "dsh-remote",
             "version": "1.6.3"
           }
+        },
+        {
+          "version": "1.6.4",
+          "publishTimestamp": 1796014714,
+          "source": {
+            "type": "npm",
+            "package": "dsh-remote",
+            "version": "1.6.4"
+          }
+        },
+        {
+          "version": "1.6.5",
+          "publishTimestamp": 1796059488,
+          "source": {
+            "type": "npm",
+            "package": "dsh-remote",
+            "version": "1.6.5"
+          }
         }
       ],
       "title": {
         "en": "dsh-remote"
       },
       "description": {
-        "en": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.",
-        "zh": "SSH 远程工作区插件：跨主机并行管理多个项目，支持远程文件浏览与编辑、递归搜索、终端、Git diff，以及绑定工作区的 Agent 工具（远程改代码、构建、跑测试），可选 IDE 布局。"
+        "en": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout."
       }
     },
     {
@@ -109003,14 +110308,25 @@
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           }
+        },
+        {
+          "version": "0.25.1",
+          "publishTimestamp": 1796048632,
+          "source": {
+            "type": "npm",
+            "package": "dsh-rewind-plugin",
+            "version": "0.25.1"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
         }
       ],
       "title": {
         "en": "dsh-rewind-plugin"
       },
       "description": {
-        "en": "In-window conversation rewind with workspace file restore",
-        "zh": "会话内回退插件：把对话回退到之前任意一步，并同步恢复工作区文件到当时状态，方便放心试错、随时撤销 AI 的改动。"
+        "en": "In-window conversation rewind with workspace file restore"
       }
     },
     {
@@ -110182,8 +111498,7 @@
         "en": "dsh-roost"
       },
       "description": {
-        "en": "把 QQ 开放平台的官方机器人接进 DeepSeek Harness：首次接入向导自动装好 Roost 内核并完成一键直连，每个会话独立持久上下文，三层记忆（事实/日记/图谱），情绪影响主动搭话，按说话人分档收放本地工具，扩展以 MCP server 形式装载。",
-        "zh": "基于 QQ 官方机器人平台私嫁的 DSH 桥接插件：首次接入自动安装 Roost 内核组件，支持每个会话独立的模式切换（真实/角色/图谱）、多模态消息、群管理等扩展能力。"
+        "en": "把 QQ 开放平台的官方机器人接进 DeepSeek Harness：首次接入向导自动装好 Roost 内核并完成一键直连，每个会话独立持久上下文，三层记忆（事实/日记/图谱），情绪影响主动搭话，按说话人分档收放本地工具，扩展以 MCP server 形式装载。"
       }
     },
     {
@@ -110293,8 +111608,7 @@
         "en": "dsh-tools"
       },
       "description": {
-        "en": "DSH web plugin: personal toolbox with per-feature toggles, task-done corner notification, and one-click dsh web restart.",
-        "zh": "DSH 网页端个人工具箱：每个功能独立开关，任务完成角落通知，一键重启 dsh web。"
+        "en": "DSH web plugin: personal toolbox with per-feature toggles, task-done corner notification, and one-click dsh web restart."
       }
     },
     {
@@ -110317,8 +111631,7 @@
         "en": "dsh-travel-planner"
       },
       "description": {
-        "en": "旅行规划师：DeepSeek Harness (DSH) 的旅行规划 agent——实时查高铁/机票/酒店与真实路线，交付单文件 HTML 路书",
-        "zh": "旅行规划师 agent preset：一句话需求即可实时查询高铁/机票/酒店与真实路线，最终交付一份可离线打开的单文件 HTML 旅行路书，含逐日行程与实用信息。"
+        "en": "旅行规划师：DeepSeek Harness (DSH) 的旅行规划 agent——实时查高铁/机票/酒店与真实路线，交付单文件 HTML 路书"
       }
     },
     {
@@ -110626,8 +111939,7 @@
         "en": "dsh-univer-office"
       },
       "description": {
-        "en": "DSH × Univer integration with a bundled collaboration Gateway and Viewer: inline previews, live floating Worktree windows, and session-end review actions in DeepSeek Harness.",
-        "zh": "DSH 的 Univer 办公集成：内置协作 Gateway 与 Viewer，支持表格/文档/幻灯片的内联预览、实时浮窗 Worktree 窗口，以及会话结束时的审阅动作。"
+        "en": "DSH × Univer integration with a bundled collaboration Gateway and Viewer: inline previews, live floating Worktree windows, and session-end review actions in DeepSeek Harness."
       }
     },
     {
@@ -110773,8 +112085,7 @@
         "en": "dsh-web-mobile"
       },
       "description": {
-        "en": "尽可能的使dsh适配竖屏等移动端设备",
-        "zh": "DSH Web UI 移动端适配插件：让 DSH 在手机竖屏下也好用——弹窗改底部浮层、适配刘海屏安全区与深浅主题、输入区窄屏不重叠，长会话大 JSON 自动压缩提速；平板限宽居中，桌面端完全不干预。"
+        "en": "尽可能的使dsh适配竖屏等移动端设备"
       }
     },
     {
@@ -111331,8 +112642,7 @@
         "en": "dsh-wechat"
       },
       "description": {
-        "en": "Bridge WeChat (iLink bot) to DeepSeek Harness (DSH)",
-        "zh": "把微信变成 DSH 的第二客户端：通过 iLink bot 桥接，在微信里与你的 agent 聊天，支持文字、图片、文件和语音双向传输，用 slash 命令管理会话、工作区、模型与权限；在 设置→WeChat 扫码登录即可使用。"
+        "en": "Bridge WeChat (iLink bot) to DeepSeek Harness (DSH)"
       }
     },
     {
@@ -111481,2267 +112791,22 @@
             "package": "dsh-windows-mcp",
             "version": "0.2.14"
           }
+        },
+        {
+          "version": "0.2.15",
+          "publishTimestamp": 1796042631,
+          "source": {
+            "type": "npm",
+            "package": "dsh-windows-mcp",
+            "version": "0.2.15"
+          }
         }
       ],
       "title": {
         "en": "dsh-windows-mcp"
       },
       "description": {
-        "en": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
-        "zh": "Windows 桌面自动化插件：通过官方 MCP 客户端桥接 CursorTouch/Windows-MCP，把截图、UI 自动化、鼠标键盘输入、剪贴板、进程与注册表操作接入 DSH。"
-      }
-    },
-    {
-      "name": "dshmarket",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1786702362,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.0.0"
-          }
-        },
-        {
-          "version": "1.0.1",
-          "publishTimestamp": 1786703058,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.0.1"
-          }
-        },
-        {
-          "version": "1.0.2",
-          "publishTimestamp": 1786703681,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.0.2"
-          }
-        },
-        {
-          "version": "1.0.3",
-          "publishTimestamp": 1786713433,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.0.3"
-          }
-        },
-        {
-          "version": "1.1.0",
-          "publishTimestamp": 1786722823,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.1.0"
-          }
-        },
-        {
-          "version": "1.2.0",
-          "publishTimestamp": 1786729391,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.2.0"
-          }
-        },
-        {
-          "version": "1.2.1",
-          "publishTimestamp": 1786730431,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.2.1"
-          }
-        },
-        {
-          "version": "1.2.2",
-          "publishTimestamp": 1786731015,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.2.2"
-          }
-        },
-        {
-          "version": "1.2.3",
-          "publishTimestamp": 1786762701,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.2.3"
-          }
-        },
-        {
-          "version": "1.2.4",
-          "publishTimestamp": 1786769087,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.2.4"
-          }
-        },
-        {
-          "version": "1.3.0",
-          "publishTimestamp": 1786774940,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.3.0"
-          }
-        },
-        {
-          "version": "1.3.1",
-          "publishTimestamp": 1786784743,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.3.1"
-          }
-        },
-        {
-          "version": "1.4.0",
-          "publishTimestamp": 1786786753,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.4.0"
-          }
-        },
-        {
-          "version": "1.4.1",
-          "publishTimestamp": 1786788985,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.4.1"
-          }
-        },
-        {
-          "version": "1.5.0",
-          "publishTimestamp": 1786807338,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.5.0"
-          }
-        },
-        {
-          "version": "1.5.1",
-          "publishTimestamp": 1786843444,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.5.1"
-          }
-        },
-        {
-          "version": "1.6.0",
-          "publishTimestamp": 1786847700,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.6.0"
-          }
-        },
-        {
-          "version": "1.7.0",
-          "publishTimestamp": 1786851086,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.7.0"
-          }
-        },
-        {
-          "version": "1.8.0",
-          "publishTimestamp": 1786854984,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.8.0"
-          }
-        },
-        {
-          "version": "1.9.0",
-          "publishTimestamp": 1786864997,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.9.0"
-          }
-        },
-        {
-          "version": "1.10.0",
-          "publishTimestamp": 1786890562,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.10.0"
-          }
-        },
-        {
-          "version": "1.10.1",
-          "publishTimestamp": 1786893157,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.10.1"
-          }
-        },
-        {
-          "version": "1.11.0",
-          "publishTimestamp": 1786938816,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.11.0"
-          }
-        },
-        {
-          "version": "1.11.1",
-          "publishTimestamp": 1786955152,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.11.1"
-          }
-        },
-        {
-          "version": "1.11.2",
-          "publishTimestamp": 1786970635,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.11.2"
-          }
-        },
-        {
-          "version": "1.11.3",
-          "publishTimestamp": 1786984915,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.11.3"
-          }
-        },
-        {
-          "version": "1.12.0",
-          "publishTimestamp": 1787022613,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.12.0"
-          }
-        },
-        {
-          "version": "1.12.1",
-          "publishTimestamp": 1787025257,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.12.1"
-          }
-        },
-        {
-          "version": "1.12.2",
-          "publishTimestamp": 1787037047,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.12.2"
-          }
-        },
-        {
-          "version": "1.13.0",
-          "publishTimestamp": 1787045054,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.13.0"
-          }
-        },
-        {
-          "version": "1.13.1",
-          "publishTimestamp": 1787046409,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.13.1"
-          }
-        },
-        {
-          "version": "1.14.0-beta.1",
-          "publishTimestamp": 1787053206,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.14.0-beta.1"
-          }
-        },
-        {
-          "version": "1.14.0-beta.2",
-          "publishTimestamp": 1787058360,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.14.0-beta.2"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608181407-2fad14a",
-          "publishTimestamp": 1787062039,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608181407-2fad14a"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608181550-5dab1d8",
-          "publishTimestamp": 1787068239,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608181550-5dab1d8"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608181604-adf97aa",
-          "publishTimestamp": 1787069075,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608181604-adf97aa"
-          }
-        },
-        {
-          "version": "1.14.0",
-          "publishTimestamp": 1787074961,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.14.0"
-          }
-        },
-        {
-          "version": "1.14.1",
-          "publishTimestamp": 1787102206,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.14.1"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608190348-f4a993f",
-          "publishTimestamp": 1787111353,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608190348-f4a993f"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608190507-ae1c41c",
-          "publishTimestamp": 1787116027,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608190507-ae1c41c"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608190526-6bd77fe",
-          "publishTimestamp": 1787117199,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608190526-6bd77fe"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608190759-656900b",
-          "publishTimestamp": 1787126396,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608190759-656900b"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608190840-e9c36be",
-          "publishTimestamp": 1787128832,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608190840-e9c36be"
-          }
-        },
-        {
-          "version": "1.15.0-dev.202608190915-7ee451a",
-          "publishTimestamp": 1787130959,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-dev.202608190915-7ee451a"
-          }
-        },
-        {
-          "version": "1.15.0-beta.1",
-          "publishTimestamp": 1787133053,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-beta.1"
-          }
-        },
-        {
-          "version": "1.15.0-beta.2",
-          "publishTimestamp": 1787134062,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0-beta.2"
-          }
-        },
-        {
-          "version": "1.15.0",
-          "publishTimestamp": 1787134510,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.15.0"
-          }
-        },
-        {
-          "version": "1.16.0-dev.202608191435-2f52e6f",
-          "publishTimestamp": 1787150136,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.0-dev.202608191435-2f52e6f"
-          }
-        },
-        {
-          "version": "1.16.0-dev.202608191514-19afba9",
-          "publishTimestamp": 1787152476,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.0-dev.202608191514-19afba9"
-          }
-        },
-        {
-          "version": "1.16.0-beta.1",
-          "publishTimestamp": 1787219563,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.0-beta.1"
-          }
-        },
-        {
-          "version": "1.16.0-beta.2",
-          "publishTimestamp": 1787220268,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.0-beta.2"
-          }
-        },
-        {
-          "version": "1.16.0-beta.3",
-          "publishTimestamp": 1787221105,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.0-beta.3"
-          }
-        },
-        {
-          "version": "1.16.0",
-          "publishTimestamp": 1787222401,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.0"
-          }
-        },
-        {
-          "version": "1.16.1",
-          "publishTimestamp": 1787246283,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.1"
-          }
-        },
-        {
-          "version": "1.16.2",
-          "publishTimestamp": 1787247608,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.2"
-          }
-        },
-        {
-          "version": "1.16.3",
-          "publishTimestamp": 1787279070,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.3"
-          }
-        },
-        {
-          "version": "1.16.4",
-          "publishTimestamp": 1787283112,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.4"
-          }
-        },
-        {
-          "version": "1.16.5",
-          "publishTimestamp": 1787287041,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.5"
-          }
-        },
-        {
-          "version": "1.16.6",
-          "publishTimestamp": 1787288904,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.16.6"
-          }
-        },
-        {
-          "version": "1.17.0",
-          "publishTimestamp": 1787292370,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.17.0"
-          }
-        },
-        {
-          "version": "1.17.1",
-          "publishTimestamp": 1787294307,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.17.1"
-          }
-        },
-        {
-          "version": "1.18.0",
-          "publishTimestamp": 1787371863,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.18.0"
-          }
-        },
-        {
-          "version": "1.18.1",
-          "publishTimestamp": 1787414912,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.18.1"
-          }
-        },
-        {
-          "version": "1.19.0-beta.1",
-          "publishTimestamp": 1787420376,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.19.0-beta.1"
-          }
-        },
-        {
-          "version": "1.19.0-beta.2",
-          "publishTimestamp": 1787456061,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.19.0-beta.2"
-          }
-        },
-        {
-          "version": "1.19.0-beta.3",
-          "publishTimestamp": 1787458787,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.19.0-beta.3"
-          }
-        },
-        {
-          "version": "1.19.0-beta.4",
-          "publishTimestamp": 1787461557,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.19.0-beta.4"
-          }
-        },
-        {
-          "version": "1.19.0",
-          "publishTimestamp": 1787464816,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.19.0"
-          }
-        },
-        {
-          "version": "1.19.1",
-          "publishTimestamp": 1787489866,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.19.1"
-          }
-        },
-        {
-          "version": "1.20.0",
-          "publishTimestamp": 1787492526,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.20.0"
-          }
-        },
-        {
-          "version": "1.20.1",
-          "publishTimestamp": 1787495206,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.20.1"
-          }
-        },
-        {
-          "version": "1.20.2",
-          "publishTimestamp": 1787495716,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.20.2"
-          }
-        },
-        {
-          "version": "1.20.3",
-          "publishTimestamp": 1787502563,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.20.3"
-          }
-        },
-        {
-          "version": "1.20.4",
-          "publishTimestamp": 1787503039,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.20.4"
-          }
-        },
-        {
-          "version": "1.21.0",
-          "publishTimestamp": 1787505991,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.21.0"
-          }
-        },
-        {
-          "version": "1.21.1",
-          "publishTimestamp": 1787542432,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.21.1"
-          }
-        },
-        {
-          "version": "1.21.2",
-          "publishTimestamp": 1787544038,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.21.2"
-          }
-        },
-        {
-          "version": "1.21.3",
-          "publishTimestamp": 1787563616,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.21.3"
-          }
-        },
-        {
-          "version": "1.21.4",
-          "publishTimestamp": 1787566523,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.21.4"
-          }
-        },
-        {
-          "version": "1.22.0",
-          "publishTimestamp": 1787568110,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.22.0"
-          }
-        },
-        {
-          "version": "1.23.0",
-          "publishTimestamp": 1787571780,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.23.0"
-          }
-        },
-        {
-          "version": "1.23.1",
-          "publishTimestamp": 1787573262,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.23.1"
-          }
-        },
-        {
-          "version": "1.24.0",
-          "publishTimestamp": 1787574318,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.24.0"
-          }
-        },
-        {
-          "version": "1.25.0",
-          "publishTimestamp": 1787581829,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.25.0"
-          }
-        },
-        {
-          "version": "1.26.0",
-          "publishTimestamp": 1787583256,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.26.0"
-          }
-        },
-        {
-          "version": "1.27.0",
-          "publishTimestamp": 1787631159,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.27.0"
-          }
-        },
-        {
-          "version": "1.28.0",
-          "publishTimestamp": 1787632822,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.28.0"
-          }
-        },
-        {
-          "version": "1.28.1",
-          "publishTimestamp": 1787634044,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.28.1"
-          }
-        },
-        {
-          "version": "1.28.2",
-          "publishTimestamp": 1787640603,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.28.2"
-          }
-        },
-        {
-          "version": "1.29.0",
-          "publishTimestamp": 1787641715,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.29.0"
-          }
-        },
-        {
-          "version": "1.29.1",
-          "publishTimestamp": 1787642930,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.29.1"
-          }
-        },
-        {
-          "version": "1.29.2",
-          "publishTimestamp": 1787644233,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.29.2"
-          }
-        },
-        {
-          "version": "1.29.3",
-          "publishTimestamp": 1787718564,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.29.3"
-          }
-        },
-        {
-          "version": "1.30.0",
-          "publishTimestamp": 1787720593,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.30.0"
-          }
-        },
-        {
-          "version": "1.31.0",
-          "publishTimestamp": 1787725213,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.31.0"
-          }
-        },
-        {
-          "version": "1.31.1",
-          "publishTimestamp": 1787727003,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.31.1"
-          }
-        },
-        {
-          "version": "1.31.2",
-          "publishTimestamp": 1787802967,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.31.2"
-          }
-        },
-        {
-          "version": "1.32.0",
-          "publishTimestamp": 1787814505,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.32.0"
-          }
-        },
-        {
-          "version": "1.33.0",
-          "publishTimestamp": 1787820637,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.33.0"
-          }
-        },
-        {
-          "version": "1.34.0",
-          "publishTimestamp": 1787835540,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.34.0"
-          }
-        },
-        {
-          "version": "1.35.0",
-          "publishTimestamp": 1787892829,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.35.0"
-          }
-        },
-        {
-          "version": "1.36.0",
-          "publishTimestamp": 1787931525,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.36.0"
-          }
-        },
-        {
-          "version": "1.37.0",
-          "publishTimestamp": 1788060715,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.37.0"
-          }
-        },
-        {
-          "version": "1.38.0",
-          "publishTimestamp": 1788081469,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.38.0"
-          }
-        },
-        {
-          "version": "1.38.1",
-          "publishTimestamp": 1788104561,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.38.1"
-          }
-        },
-        {
-          "version": "1.39.0",
-          "publishTimestamp": 1788236152,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.39.0"
-          }
-        },
-        {
-          "version": "1.40.0",
-          "publishTimestamp": 1788322809,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.40.0"
-          }
-        },
-        {
-          "version": "1.41.0",
-          "publishTimestamp": 1788426491,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.41.0"
-          }
-        },
-        {
-          "version": "1.42.0",
-          "publishTimestamp": 1788540739,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.42.0"
-          }
-        },
-        {
-          "version": "1.43.0",
-          "publishTimestamp": 1788582631,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.43.0"
-          }
-        },
-        {
-          "version": "1.44.0",
-          "publishTimestamp": 1788621754,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.44.0"
-          }
-        },
-        {
-          "version": "1.45.0",
-          "publishTimestamp": 1788794295,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.45.0"
-          }
-        },
-        {
-          "version": "1.45.1",
-          "publishTimestamp": 1788878217,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.45.1"
-          }
-        },
-        {
-          "version": "1.46.0",
-          "publishTimestamp": 1789269842,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.46.0"
-          }
-        },
-        {
-          "version": "1.46.1",
-          "publishTimestamp": 1789287053,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.46.1"
-          }
-        },
-        {
-          "version": "1.47.0",
-          "publishTimestamp": 1789448370,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.47.0"
-          }
-        },
-        {
-          "version": "1.48.0",
-          "publishTimestamp": 1789740490,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.48.0"
-          }
-        },
-        {
-          "version": "1.49.0",
-          "publishTimestamp": 1789823495,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.49.0"
-          }
-        },
-        {
-          "version": "1.50.0",
-          "publishTimestamp": 1789873395,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.50.0"
-          }
-        },
-        {
-          "version": "1.51.0",
-          "publishTimestamp": 1789912937,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.51.0"
-          }
-        },
-        {
-          "version": "1.52.0",
-          "publishTimestamp": 1789925545,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.52.0"
-          }
-        },
-        {
-          "version": "1.53.0",
-          "publishTimestamp": 1789998201,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.53.0"
-          }
-        },
-        {
-          "version": "1.54.0",
-          "publishTimestamp": 1790010660,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.54.0"
-          }
-        },
-        {
-          "version": "1.55.0",
-          "publishTimestamp": 1790062606,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.55.0"
-          }
-        },
-        {
-          "version": "1.56.0",
-          "publishTimestamp": 1790094619,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.56.0"
-          }
-        },
-        {
-          "version": "1.57.0",
-          "publishTimestamp": 1790096587,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.57.0"
-          }
-        },
-        {
-          "version": "1.58.0",
-          "publishTimestamp": 1790131597,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.58.0"
-          }
-        },
-        {
-          "version": "1.59.0",
-          "publishTimestamp": 1790184115,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.59.0"
-          }
-        },
-        {
-          "version": "1.60.0",
-          "publishTimestamp": 1790214304,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.60.0"
-          }
-        },
-        {
-          "version": "1.61.0",
-          "publishTimestamp": 1790216038,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.61.0"
-          }
-        },
-        {
-          "version": "1.62.0",
-          "publishTimestamp": 1790225241,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.62.0"
-          }
-        },
-        {
-          "version": "1.63.0",
-          "publishTimestamp": 1790232879,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.63.0"
-          }
-        },
-        {
-          "version": "1.64.0",
-          "publishTimestamp": 1790234188,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.64.0"
-          }
-        },
-        {
-          "version": "1.65.0",
-          "publishTimestamp": 1790248133,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.65.0"
-          }
-        },
-        {
-          "version": "1.65.1",
-          "publishTimestamp": 1790260223,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.65.1"
-          }
-        },
-        {
-          "version": "1.65.2",
-          "publishTimestamp": 1790346187,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.65.2"
-          }
-        },
-        {
-          "version": "1.65.3",
-          "publishTimestamp": 1790346609,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.65.3"
-          }
-        },
-        {
-          "version": "1.65.4",
-          "publishTimestamp": 1790351726,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.65.4"
-          }
-        },
-        {
-          "version": "1.66.0",
-          "publishTimestamp": 1790357195,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.0"
-          }
-        },
-        {
-          "version": "1.66.1",
-          "publishTimestamp": 1790386339,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.1"
-          }
-        },
-        {
-          "version": "1.66.2",
-          "publishTimestamp": 1790439699,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.2"
-          }
-        },
-        {
-          "version": "1.66.3",
-          "publishTimestamp": 1790526601,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.3"
-          }
-        },
-        {
-          "version": "1.66.4",
-          "publishTimestamp": 1790605760,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.4"
-          }
-        },
-        {
-          "version": "1.66.5",
-          "publishTimestamp": 1790607962,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.5"
-          }
-        },
-        {
-          "version": "1.66.6",
-          "publishTimestamp": 1790700071,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.6"
-          }
-        },
-        {
-          "version": "1.66.7",
-          "publishTimestamp": 1790785417,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.7"
-          }
-        },
-        {
-          "version": "1.66.8",
-          "publishTimestamp": 1790872472,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.8"
-          }
-        },
-        {
-          "version": "1.66.9",
-          "publishTimestamp": 1791219848,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.9"
-          }
-        },
-        {
-          "version": "1.66.10",
-          "publishTimestamp": 1791389869,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.10"
-          }
-        },
-        {
-          "version": "1.66.11",
-          "publishTimestamp": 1791401439,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.11"
-          }
-        },
-        {
-          "version": "1.66.12",
-          "publishTimestamp": 1791461587,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.12"
-          }
-        },
-        {
-          "version": "1.66.13",
-          "publishTimestamp": 1791467865,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.13"
-          }
-        },
-        {
-          "version": "1.66.14",
-          "publishTimestamp": 1791472082,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.14"
-          }
-        },
-        {
-          "version": "1.66.15",
-          "publishTimestamp": 1791621802,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.15"
-          }
-        },
-        {
-          "version": "1.66.16",
-          "publishTimestamp": 1791728548,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.16"
-          }
-        },
-        {
-          "version": "1.66.17",
-          "publishTimestamp": 1791729344,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.17"
-          }
-        },
-        {
-          "version": "1.66.18",
-          "publishTimestamp": 1791824911,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.18"
-          }
-        },
-        {
-          "version": "1.66.19",
-          "publishTimestamp": 1791868588,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.19"
-          }
-        },
-        {
-          "version": "1.66.20",
-          "publishTimestamp": 1791871615,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.20"
-          }
-        },
-        {
-          "version": "1.66.21",
-          "publishTimestamp": 1791912305,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.21"
-          }
-        },
-        {
-          "version": "1.66.22",
-          "publishTimestamp": 1791998981,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.22"
-          }
-        },
-        {
-          "version": "1.66.23",
-          "publishTimestamp": 1792067083,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.23"
-          }
-        },
-        {
-          "version": "1.66.24",
-          "publishTimestamp": 1792073083,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.24"
-          }
-        },
-        {
-          "version": "1.66.25",
-          "publishTimestamp": 1792075605,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.25"
-          }
-        },
-        {
-          "version": "1.66.26",
-          "publishTimestamp": 1792076581,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.26"
-          }
-        },
-        {
-          "version": "1.66.27",
-          "publishTimestamp": 1792080118,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.27"
-          }
-        },
-        {
-          "version": "1.66.28",
-          "publishTimestamp": 1792130422,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.28"
-          }
-        },
-        {
-          "version": "1.66.29",
-          "publishTimestamp": 1792169401,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.29"
-          }
-        },
-        {
-          "version": "1.66.30",
-          "publishTimestamp": 1792169683,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.30"
-          }
-        },
-        {
-          "version": "1.66.31",
-          "publishTimestamp": 1792170282,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.31"
-          }
-        },
-        {
-          "version": "1.66.32",
-          "publishTimestamp": 1792170484,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.32"
-          }
-        },
-        {
-          "version": "1.66.33",
-          "publishTimestamp": 1792225580,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.33"
-          }
-        },
-        {
-          "version": "1.66.34",
-          "publishTimestamp": 1792226842,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.34"
-          }
-        },
-        {
-          "version": "1.66.35",
-          "publishTimestamp": 1792228258,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.35"
-          }
-        },
-        {
-          "version": "1.66.36",
-          "publishTimestamp": 1792258063,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.36"
-          }
-        },
-        {
-          "version": "1.66.37",
-          "publishTimestamp": 1792259271,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.37"
-          }
-        },
-        {
-          "version": "1.66.38",
-          "publishTimestamp": 1792315831,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.38"
-          }
-        },
-        {
-          "version": "1.66.39",
-          "publishTimestamp": 1792324999,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.39"
-          }
-        },
-        {
-          "version": "1.66.40",
-          "publishTimestamp": 1792343780,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.40"
-          }
-        },
-        {
-          "version": "1.66.41",
-          "publishTimestamp": 1792347993,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.41"
-          }
-        },
-        {
-          "version": "1.66.42",
-          "publishTimestamp": 1792356234,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.42"
-          }
-        },
-        {
-          "version": "1.66.43",
-          "publishTimestamp": 1792429105,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.43"
-          }
-        },
-        {
-          "version": "1.66.44",
-          "publishTimestamp": 1792434259,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.44"
-          }
-        },
-        {
-          "version": "1.66.45",
-          "publishTimestamp": 1792518041,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.45"
-          }
-        },
-        {
-          "version": "1.66.46",
-          "publishTimestamp": 1792603104,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.46"
-          }
-        },
-        {
-          "version": "1.66.47",
-          "publishTimestamp": 1792608867,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.66.47"
-          }
-        },
-        {
-          "version": "1.67.0",
-          "publishTimestamp": 1792677621,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.67.0"
-          }
-        },
-        {
-          "version": "1.68.0",
-          "publishTimestamp": 1792696938,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.68.0"
-          }
-        },
-        {
-          "version": "1.69.0",
-          "publishTimestamp": 1792702685,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.69.0"
-          }
-        },
-        {
-          "version": "1.70.0",
-          "publishTimestamp": 1792779444,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.70.0"
-          }
-        },
-        {
-          "version": "1.70.1",
-          "publishTimestamp": 1792788072,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.70.1"
-          }
-        },
-        {
-          "version": "1.70.2",
-          "publishTimestamp": 1792861583,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.70.2"
-          }
-        },
-        {
-          "version": "1.70.3",
-          "publishTimestamp": 1793040626,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.70.3"
-          }
-        },
-        {
-          "version": "1.71.0",
-          "publishTimestamp": 1793042161,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.71.0"
-          }
-        },
-        {
-          "version": "1.71.1",
-          "publishTimestamp": 1793043066,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.71.1"
-          }
-        },
-        {
-          "version": "1.72.0",
-          "publishTimestamp": 1793121720,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.72.0"
-          }
-        },
-        {
-          "version": "1.72.1",
-          "publishTimestamp": 1793128215,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.72.1"
-          }
-        },
-        {
-          "version": "1.73.0",
-          "publishTimestamp": 1793129246,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.0"
-          }
-        },
-        {
-          "version": "1.73.1",
-          "publishTimestamp": 1793134503,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.1"
-          }
-        },
-        {
-          "version": "1.73.2",
-          "publishTimestamp": 1793208063,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.2"
-          }
-        },
-        {
-          "version": "1.73.3",
-          "publishTimestamp": 1793219941,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.3"
-          }
-        },
-        {
-          "version": "1.73.4",
-          "publishTimestamp": 1793293980,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.4"
-          }
-        },
-        {
-          "version": "1.73.5",
-          "publishTimestamp": 1793307029,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.5"
-          }
-        },
-        {
-          "version": "1.73.6",
-          "publishTimestamp": 1793385977,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.6"
-          }
-        },
-        {
-          "version": "1.73.7",
-          "publishTimestamp": 1793473349,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.7"
-          }
-        },
-        {
-          "version": "1.73.8",
-          "publishTimestamp": 1793559713,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.8"
-          }
-        },
-        {
-          "version": "1.73.9",
-          "publishTimestamp": 1793645854,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.9"
-          }
-        },
-        {
-          "version": "1.73.10",
-          "publishTimestamp": 1793739051,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.10"
-          }
-        },
-        {
-          "version": "1.73.11",
-          "publishTimestamp": 1793820231,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.11"
-          }
-        },
-        {
-          "version": "1.73.12",
-          "publishTimestamp": 1793911452,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.12"
-          }
-        },
-        {
-          "version": "1.73.13",
-          "publishTimestamp": 1793985539,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.13"
-          }
-        },
-        {
-          "version": "1.73.14",
-          "publishTimestamp": 1794000375,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.14"
-          }
-        },
-        {
-          "version": "1.73.15",
-          "publishTimestamp": 1794071852,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.15"
-          }
-        },
-        {
-          "version": "1.73.16",
-          "publishTimestamp": 1794156839,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.16"
-          }
-        },
-        {
-          "version": "1.73.17",
-          "publishTimestamp": 1794244105,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.17"
-          }
-        },
-        {
-          "version": "1.73.18",
-          "publishTimestamp": 1794415778,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.18"
-          }
-        },
-        {
-          "version": "1.73.19",
-          "publishTimestamp": 1794465678,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.19"
-          }
-        },
-        {
-          "version": "1.73.20",
-          "publishTimestamp": 1794775523,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.20"
-          }
-        },
-        {
-          "version": "1.73.21",
-          "publishTimestamp": 1795010663,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.21"
-          }
-        },
-        {
-          "version": "1.73.22",
-          "publishTimestamp": 1795075843,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.22"
-          }
-        },
-        {
-          "version": "1.73.23",
-          "publishTimestamp": 1795108485,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.23"
-          }
-        },
-        {
-          "version": "1.73.24",
-          "publishTimestamp": 1795158786,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.24"
-          }
-        },
-        {
-          "version": "1.73.25",
-          "publishTimestamp": 1795175676,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.25"
-          }
-        },
-        {
-          "version": "1.73.26",
-          "publishTimestamp": 1795187962,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.73.26"
-          }
-        },
-        {
-          "version": "1.74.0",
-          "publishTimestamp": 1795194918,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.74.0"
-          }
-        },
-        {
-          "version": "1.75.0",
-          "publishTimestamp": 1795255296,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.75.0"
-          }
-        },
-        {
-          "version": "1.76.0",
-          "publishTimestamp": 1795277321,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.76.0"
-          }
-        },
-        {
-          "version": "1.76.1",
-          "publishTimestamp": 1795277769,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.76.1"
-          }
-        },
-        {
-          "version": "1.77.0",
-          "publishTimestamp": 1795281161,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.77.0"
-          }
-        },
-        {
-          "version": "1.77.1",
-          "publishTimestamp": 1795286999,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.77.1"
-          }
-        },
-        {
-          "version": "1.78.0",
-          "publishTimestamp": 1795347852,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.78.0"
-          }
-        },
-        {
-          "version": "1.79.0",
-          "publishTimestamp": 1795360360,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.79.0"
-          }
-        },
-        {
-          "version": "1.80.0",
-          "publishTimestamp": 1795363612,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.80.0"
-          }
-        },
-        {
-          "version": "1.80.1",
-          "publishTimestamp": 1795452578,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.80.1"
-          }
-        },
-        {
-          "version": "1.80.2",
-          "publishTimestamp": 1795507645,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.80.2"
-          }
-        },
-        {
-          "version": "1.80.3",
-          "publishTimestamp": 1795510016,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.80.3"
-          }
-        },
-        {
-          "version": "1.81.0",
-          "publishTimestamp": 1795513864,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.81.0"
-          }
-        },
-        {
-          "version": "1.81.1",
-          "publishTimestamp": 1795517266,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.81.1"
-          }
-        },
-        {
-          "version": "1.82.0",
-          "publishTimestamp": 1795521974,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.82.0"
-          }
-        },
-        {
-          "version": "1.82.1",
-          "publishTimestamp": 1795525478,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.82.1"
-          }
-        },
-        {
-          "version": "1.83.0",
-          "publishTimestamp": 1795526327,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.83.0"
-          }
-        },
-        {
-          "version": "1.83.1",
-          "publishTimestamp": 1795527118,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.83.1"
-          }
-        },
-        {
-          "version": "1.83.2",
-          "publishTimestamp": 1795530605,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.83.2"
-          }
-        },
-        {
-          "version": "1.83.3",
-          "publishTimestamp": 1795532012,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.83.3"
-          }
-        },
-        {
-          "version": "1.84.0",
-          "publishTimestamp": 1795533609,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.84.0"
-          }
-        },
-        {
-          "version": "1.84.1",
-          "publishTimestamp": 1795534482,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.84.1"
-          }
-        },
-        {
-          "version": "1.84.2",
-          "publishTimestamp": 1795699862,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.84.2"
-          }
-        },
-        {
-          "version": "1.85.0",
-          "publishTimestamp": 1795798402,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.85.0"
-          }
-        },
-        {
-          "version": "1.85.1",
-          "publishTimestamp": 1795930907,
-          "source": {
-            "type": "npm",
-            "package": "dshmarket",
-            "version": "1.85.1"
-          }
-        }
-      ],
-      "title": {
-        "en": "dshmarket"
-      },
-      "description": {
-        "en": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。",
-        "zh": "DSH 内置可视化插件市场：浏览、搜索并一键安装社区插件，装完即用，免命令行。"
+        "en": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge."
       }
     },
     {
@@ -113751,8 +112816,7 @@
         "zh": "安简技能包"
       },
       "description": {
-        "en": "Self-hosted skill packs bundle: ships 4 skills - smart-charts (32 interactive chart types), data-analysis-plus, data-analyst-pro and graphify; made visible in the plugin page via a custom plugin index.",
-        "zh": "自建技能组合包（本机私有仓库托管）：随包内置 smart-charts（32种交互式图表）、data-analysis-plus（数据分析方法论）、data-analyst-pro（表格数据一键分析）、graphify（知识图谱生成）4 个技能，通过自定义插件索引实现插件页可见与版本更新提示。"
+        "zh": "4 个技能的插件化打包：smart-charts、data-analysis-plus、data-analyst-pro、graphify"
       },
       "repository": {
         "type": "git",
