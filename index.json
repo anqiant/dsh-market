@@ -112810,6 +112810,34 @@
       }
     },
     {
+      "name": "@next-ai-drawio/dsh",
+      "title": {
+        "en": "Next AI Draw.io",
+        "zh": "Next AI Draw.io 绘图"
+      },
+      "description": {
+        "zh": "draw.io 绘图 MCP 全套工具：新建/编辑多页图表、实时浏览器预览、导出 drawio/PNG/SVG，预览可嵌入 DSH 右侧边栏；配套云/网络图标库与流程图指南。"
+      },
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/DayuanJiang/next-ai-draw-io"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1764300000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+            "commit": "f89e9c60a9c092281767e7c0db05baec7ac3927c",
+            "path": "packages/dsh-plugin"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },    {
       "name": "@anqia/dsh-skill-packs",
       "title": {
         "en": "Anqiant Skill Packs",
